@@ -26,6 +26,6 @@ jobs:
       - name: Run access change scan
         env:
           GH_TOKEN: ${{ secrets.GH_ACCESS_SCAN_TOKEN }}
-          SLACK_WEBHOOK_URL: https://hooks.slack.com/triggers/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
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
           ORG: moovfinancial
         run: python scripts/access_change_monitor.py
